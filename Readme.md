@@ -19,4 +19,4 @@ Ekibimizin projede kullandığı ana teknoloji yığını:
 3. **Canlı 3D Yörünge Simülasyonu:** Temizlenen verilerin eş zamanlı olarak komuta kontrol arayüzüne yansıtılması.
 4. **Loglama:** Güvenlik ve geriye dönük testler için yüksek gürültülü anomali durumlarının raporlanması.
 
-*(Daha detaylı teknik bilgi, sistem kısıtlamaları ve fonksiyonel gereksinimler için repoda bulunan `SRS_Raporu.md` dosyasını inceleyebilirsiniz.)*
+*(Daha detaylı teknik bilgi, sistem kısıtlamaları ve fonksiyonel gereksinimler için repoda bulunan `SRS_Raporu.pdf` dosyasını inceleyebilirsiniz.)*
